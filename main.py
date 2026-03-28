@@ -322,7 +322,7 @@ class GraphicsCanvas(QWidget):
         highlight_y = mid_y - amplitude * current_value
 
         painter.setPen(QPen(QColor(ACCENT_ORANGE), 2, Qt.PenStyle.DashLine))
-        painter.drawLine(int(highlight_x), mid_y, int(highlight_x), int(highlight_y))
+        painter.drawLine(int(highlight_x), int(mid_y), int(highlight_x), int(highlight_y))
 
         painter.setPen(Qt.PenStyle.NoPen)
         painter.setBrush(QColor(ACCENT_ORANGE))
